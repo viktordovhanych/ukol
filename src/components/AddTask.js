@@ -13,9 +13,9 @@ function AddTask({onSubmit}) {
     return (
         <div className="">
             <form action="" className="form d-flex flex-column align-items-start" onSubmit={submit}>
-                <input type="text" className="form-control mb-3" placeholder="Název úkolu" value={name} onChange={(e) => {setName(e.target.value)}} />
-                <input type="text" className="form-control mb-3" placeholder="Popis úkolu" value={description} onChange={(e) => {setDescription(e.target.value)}} />
-                <input type="submit" value="Přidat úkol" className="btn btn-success"/>
+                <input type="text" className="form-control mb-3" placeholder="Název prvku" value={name} onChange={(e) => {setName(e.target.value)}} />
+                <input type="number" className="form-control mb-3" placeholder="Cena prvku" value={description} onChange={(e) => {setDescription(e.target.value)}} />
+                <input type="submit" value="Přidat prvek" className="btn btn-success"/>
             </form>
         </div>
     )
